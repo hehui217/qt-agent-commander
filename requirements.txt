@@ -1,0 +1,17 @@
+# 核心层（core/、tests/、run_tests.py）为纯标准库，无需安装任何依赖即可跑通测试。
+# 以下为 adapters/ 与 tools.py 中可选功能的依赖，按需安装。
+
+# ---- 录音 / 播放（ASR 输入、TTS 输出）----
+numpy
+sounddevice
+
+# ---- TTS 降级链 ----
+edge-tts            # 在线 Edge TTS
+miniaudio           # WAV 播放
+piper-tts           # 本地 Piper 音色
+
+# ---- 系统工具（Windows）----
+pycaw               # 系统音量
+comtypes
+Pillow              # 截图
+pywin32             # SAPI 语音兜底（win32com）
